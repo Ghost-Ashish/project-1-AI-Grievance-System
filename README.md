@@ -4,7 +4,7 @@ This project uses NLP and Machine Learning to classify citizen complaints into d
 
 ## Features
 - Text preprocessing
-- TF-IDF vectorization
+- TF-IDF vectorization     
 - Logistic Regression model
 - WordCloud visualization
 
