@@ -1,0 +1,201 @@
+id,complaint_text,department,sentiment,priority
+1,Dim street lights causing safety issues,Street Lights,Positive,Medium
+2,Broken road near school area,Roads,Neutral,High
+3,Electricity outage for more than 5 hours,Electricity,Neutral,Medium
+4,Public transport not available at night,Public Transport,Negative,Low
+5,Bus service delayed frequently,Public Transport,Negative,High
+6,Street lights flickering frequently,Street Lights,Positive,Low
+7,Overcrowded buses during peak hours,Public Transport,Neutral,Low
+8,No water supply in our area since morning,Water,Negative,High
+9,No water supply in our area since morning,Water,Negative,Medium
+10,Frequent power cuts in our locality,Electricity,Negative,Medium
+11,Road damaged after heavy rain,Roads,Positive,High
+12,Overflowing dustbins near market,Sanitation,Negative,High
+13,Street lights flickering frequently,Street Lights,Neutral,Low
+14,Frequent power cuts in our locality,Electricity,Negative,High
+15,Frequent power cuts in our locality,Electricity,Negative,High
+16,Large pothole on the main road,Roads,Negative,High
+17,Low water pressure in residential area,Water,Negative,Low
+18,Overcrowded buses during peak hours,Public Transport,Neutral,Medium
+19,Low water pressure in residential area,Water,Negative,High
+20,Road damaged after heavy rain,Roads,Negative,Medium
+21,Frequent power cuts in our locality,Electricity,Negative,High
+22,Voltage fluctuation damaging appliances,Electricity,Negative,Low
+23,Road damaged after heavy rain,Roads,Neutral,High
+24,Electricity outage for more than 5 hours,Electricity,Negative,Low
+25,Traffic congestion due to poor road condition,Roads,Positive,Low
+26,Large pothole on the main road,Roads,Negative,Medium
+27,Overcrowded buses during peak hours,Public Transport,Negative,High
+28,Traffic congestion due to poor road condition,Roads,Neutral,Medium
+29,Traffic congestion due to poor road condition,Roads,Negative,Low
+30,No water supply in our area since morning,Water,Negative,High
+31,Bus service delayed frequently,Public Transport,Negative,Medium
+32,Dirty water coming from taps,Water,Negative,Medium
+33,Road damaged after heavy rain,Roads,Negative,High
+34,Overflowing dustbins near market,Sanitation,Negative,High
+35,Street lights flickering frequently,Street Lights,Negative,Medium
+36,Broken road near school area,Roads,Negative,Medium
+37,Overcrowded buses during peak hours,Public Transport,Negative,High
+38,Traffic congestion due to poor road condition,Roads,Positive,High
+39,Street lights flickering frequently,Street Lights,Neutral,Medium
+40,Water pipeline leakage near the market,Water,Positive,High
+41,Road damaged after heavy rain,Roads,Negative,Medium
+42,Transformer making loud noise,Electricity,Negative,Medium
+43,Broken street light pole,Street Lights,Neutral,Medium
+44,Dirty water coming from taps,Water,Negative,High
+45,Unclean streets in residential colony,Sanitation,Negative,Low
+46,No water supply in our area since morning,Water,Neutral,Medium
+47,Traffic congestion due to poor road condition,Roads,Neutral,High
+48,Dim street lights causing safety issues,Street Lights,Negative,High
+49,Bus service delayed frequently,Public Transport,Neutral,Low
+50,Traffic congestion due to poor road condition,Roads,Negative,Medium
+51,Dim street lights causing safety issues,Street Lights,Negative,High
+52,Broken street light pole,Street Lights,Negative,Medium
+53,Large pothole on the main road,Roads,Neutral,Medium
+54,No bus stops in our area,Public Transport,Negative,Medium
+55,Traffic congestion due to poor road condition,Roads,Negative,Low
+56,Water pipeline leakage near the market,Water,Negative,Low
+57,No bus stops in our area,Public Transport,Negative,Medium
+58,Road damaged after heavy rain,Roads,Neutral,High
+59,Large pothole on the main road,Roads,Neutral,Medium
+60,Street lights flickering frequently,Street Lights,Positive,High
+61,Street lights not working at night,Street Lights,Negative,Low
+62,No bus stops in our area,Public Transport,Negative,Low
+63,Overcrowded buses during peak hours,Public Transport,Negative,High
+64,Frequent power cuts in our locality,Electricity,Negative,Medium
+65,Dim street lights causing safety issues,Street Lights,Neutral,Low
+66,Broken road near school area,Roads,Negative,High
+67,Bad smell from drainage system,Sanitation,Negative,High
+68,No bus stops in our area,Public Transport,Negative,High
+69,No bus stops in our area,Public Transport,Positive,High
+70,Frequent power cuts in our locality,Electricity,Negative,High
+71,Broken road near school area,Roads,Neutral,Low
+72,Water pipeline leakage near the market,Water,Negative,Low
+73,Dirty water coming from taps,Water,Neutral,High
+74,Public transport not available at night,Public Transport,Negative,Low
+75,Low water pressure in residential area,Water,Neutral,Medium
+76,Dirty water coming from taps,Water,Negative,Medium
+77,Road damaged after heavy rain,Roads,Negative,Low
+78,Street lights not working at night,Street Lights,Negative,High
+79,Bad smell from drainage system,Sanitation,Negative,Low
+80,Traffic congestion due to poor road condition,Roads,Negative,Medium
+81,Broken road near school area,Roads,Negative,Medium
+82,Broken road near school area,Roads,Neutral,Medium
+83,Street lights not working at night,Street Lights,Negative,Low
+84,No bus stops in our area,Public Transport,Negative,High
+85,Electricity outage for more than 5 hours,Electricity,Negative,Medium
+86,Overflowing dustbins near market,Sanitation,Negative,High
+87,Large pothole on the main road,Roads,Negative,Medium
+88,Frequent power cuts in our locality,Electricity,Negative,Medium
+89,Road damaged after heavy rain,Roads,Positive,Medium
+90,Public transport not available at night,Public Transport,Negative,Medium
+91,Water pipeline leakage near the market,Water,Negative,Medium
+92,Electricity outage for more than 5 hours,Electricity,Negative,Medium
+93,Low water pressure in residential area,Water,Neutral,High
+94,Garbage not collected for two days,Sanitation,Negative,High
+95,Traffic congestion due to poor road condition,Roads,Neutral,Medium
+96,Traffic congestion due to poor road condition,Roads,Positive,Medium
+97,Dim street lights causing safety issues,Street Lights,Negative,High
+98,Bad smell from drainage system,Sanitation,Positive,High
+99,Frequent power cuts in our locality,Electricity,Negative,Medium
+100,Water pipeline leakage near the market,Water,Negative,Medium
+101,Unclean streets in residential colony,Sanitation,Negative,High
+102,Public transport not available at night,Public Transport,Negative,Low
+103,Unclean streets in residential colony,Sanitation,Negative,Medium
+104,Public transport not available at night,Public Transport,Negative,Medium
+105,Broken street light pole,Street Lights,Neutral,High
+106,Public transport not available at night,Public Transport,Negative,Medium
+107,Frequent power cuts in our locality,Electricity,Negative,High
+108,Broken road near school area,Roads,Negative,Medium
+109,Overflowing dustbins near market,Sanitation,Neutral,Low
+110,Transformer making loud noise,Electricity,Positive,Medium
+111,Overflowing dustbins near market,Sanitation,Negative,Low
+112,Low water pressure in residential area,Water,Positive,Low
+113,Transformer making loud noise,Electricity,Negative,High
+114,Broken road near school area,Roads,Negative,Medium
+115,Road damaged after heavy rain,Roads,Neutral,Low
+116,Street lights not working at night,Street Lights,Negative,Low
+117,Road damaged after heavy rain,Roads,Negative,High
+118,Frequent power cuts in our locality,Electricity,Positive,Medium
+119,Street lights not working at night,Street Lights,Negative,High
+120,Overcrowded buses during peak hours,Public Transport,Negative,Medium
+121,Water pipeline leakage near the market,Water,Neutral,High
+122,Transformer making loud noise,Electricity,Negative,Low
+123,Garbage not collected for two days,Sanitation,Negative,Medium
+124,Dirty water coming from taps,Water,Positive,Low
+125,Dim street lights causing safety issues,Street Lights,Negative,Medium
+126,Public transport not available at night,Public Transport,Negative,Low
+127,Broken street light pole,Street Lights,Negative,High
+128,Traffic congestion due to poor road condition,Roads,Negative,Medium
+129,Road damaged after heavy rain,Roads,Negative,High
+130,Large pothole on the main road,Roads,Negative,Medium
+131,Frequent power cuts in our locality,Electricity,Negative,Low
+132,Overflowing dustbins near market,Sanitation,Negative,Medium
+133,Public transport not available at night,Public Transport,Negative,Medium
+134,No water supply in our area since morning,Water,Negative,High
+135,Electricity outage for more than 5 hours,Electricity,Negative,High
+136,Large pothole on the main road,Roads,Neutral,Medium
+137,Transformer making loud noise,Electricity,Negative,Low
+138,Bus service delayed frequently,Public Transport,Negative,Low
+139,Bus service delayed frequently,Public Transport,Negative,Medium
+140,No bus stops in our area,Public Transport,Neutral,Medium
+141,Overcrowded buses during peak hours,Public Transport,Positive,High
+142,Traffic congestion due to poor road condition,Roads,Negative,Low
+143,Broken street light pole,Street Lights,Neutral,Low
+144,Bad smell from drainage system,Sanitation,Negative,High
+145,Voltage fluctuation damaging appliances,Electricity,Negative,High
+146,Bad smell from drainage system,Sanitation,Negative,Low
+147,Dirty water coming from taps,Water,Neutral,High
+148,Electricity outage for more than 5 hours,Electricity,Neutral,High
+149,Broken street light pole,Street Lights,Negative,Low
+150,Garbage not collected for two days,Sanitation,Negative,Medium
+151,Dirty water coming from taps,Water,Negative,High
+152,Frequent power cuts in our locality,Electricity,Negative,High
+153,Low water pressure in residential area,Water,Neutral,High
+154,Road damaged after heavy rain,Roads,Negative,Low
+155,Frequent power cuts in our locality,Electricity,Negative,High
+156,Dirty water coming from taps,Water,Negative,Medium
+157,Frequent power cuts in our locality,Electricity,Negative,High
+158,No water supply in our area since morning,Water,Negative,High
+159,Frequent power cuts in our locality,Electricity,Negative,High
+160,Broken road near school area,Roads,Negative,High
+161,Low water pressure in residential area,Water,Negative,Medium
+162,Overcrowded buses during peak hours,Public Transport,Negative,High
+163,Voltage fluctuation damaging appliances,Electricity,Neutral,Low
+164,Broken street light pole,Street Lights,Neutral,High
+165,Public transport not available at night,Public Transport,Negative,High
+166,Road damaged after heavy rain,Roads,Negative,High
+167,Traffic congestion due to poor road condition,Roads,Negative,Medium
+168,Garbage not collected for two days,Sanitation,Negative,High
+169,Dim street lights causing safety issues,Street Lights,Negative,Medium
+170,Transformer making loud noise,Electricity,Negative,Low
+171,Low water pressure in residential area,Water,Negative,Medium
+172,Broken street light pole,Street Lights,Negative,Low
+173,Overcrowded buses during peak hours,Public Transport,Negative,High
+174,Broken road near school area,Roads,Negative,High
+175,Overcrowded buses during peak hours,Public Transport,Neutral,Low
+176,Low water pressure in residential area,Water,Negative,Medium
+177,Unclean streets in residential colony,Sanitation,Negative,High
+178,No bus stops in our area,Public Transport,Positive,High
+179,Garbage not collected for two days,Sanitation,Negative,Medium
+180,Traffic congestion due to poor road condition,Roads,Negative,High
+181,Voltage fluctuation damaging appliances,Electricity,Negative,High
+182,Electricity outage for more than 5 hours,Electricity,Negative,High
+183,Traffic congestion due to poor road condition,Roads,Negative,High
+184,Transformer making loud noise,Electricity,Neutral,High
+185,Bad smell from drainage system,Sanitation,Neutral,Medium
+186,Overflowing dustbins near market,Sanitation,Positive,High
+187,Broken street light pole,Street Lights,Negative,Medium
+188,Garbage not collected for two days,Sanitation,Negative,Medium
+189,Voltage fluctuation damaging appliances,Electricity,Negative,Medium
+190,Garbage not collected for two days,Sanitation,Negative,High
+191,Voltage fluctuation damaging appliances,Electricity,Positive,Medium
+192,Electricity outage for more than 5 hours,Electricity,Negative,High
+193,Unclean streets in residential colony,Sanitation,Neutral,Medium
+194,Electricity outage for more than 5 hours,Electricity,Neutral,High
+195,Unclean streets in residential colony,Sanitation,Neutral,Medium
+196,Bad smell from drainage system,Sanitation,Negative,Low
+197,Bad smell from drainage system,Sanitation,Negative,Medium
+198,Water pipeline leakage near the market,Water,Neutral,High
+199,Public transport not available at night,Public Transport,Positive,Low
+200,Transformer making loud noise,Electricity,Positive,Medium
